@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint"
   },
+  "resend": "latest",
   "dependencies": {
     "@supabase/ssr": "latest",
     "@supabase/supabase-js": "latest",
